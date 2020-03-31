@@ -11,3 +11,13 @@ Instructions for building the glusterfs package for the CentOS Storage SIG can b
 * [Comunity Build System](https://wiki.centos.org/HowTos/CommunityBuildSystem)
 * [Storage SIG landing page](https://wiki.centos.org/SpecialInterestGroup/Storage/Gluster)
 
+E.g. build the src.rpm with:
+    $ rpmbuild -bs \
+               --define "_sourcedir $PWD/SOURCES" --define "_srcrpmdir $PWD" \
+               --define "dist .el8" SPECS/gluster-block.spec
+
+To build:
+
+    $ cbs build [--scratch] storage8-gluster-6-el8 gluster-block-0.4-5.el8.src.rpm
+
+
