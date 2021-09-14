@@ -14,10 +14,10 @@ Instructions for building the glusterfs package for the CentOS Storage SIG can b
 E.g. build the src.rpm with:
     $ rpmbuild -bs \
                --define "_sourcedir $PWD/SOURCES" --define "_srcrpmdir $PWD" \
-               --define "dist .el8" SPECS/gluster-block.spec
+               --define "dist .el9s" SPECS/gluster-block.spec
 
 To build:
 
-    $ cbs build [--scratch] storage8-gluster-6-el8 gluster-block-0.4-5.el8.src.rpm
+    $ cbs build [--scratch] storage9s-gluster-9-el9s gluster-block-0.4-5.el9s.src.rpm
 
 
